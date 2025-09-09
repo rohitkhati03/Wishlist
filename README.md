@@ -34,13 +34,9 @@ wishlist-app/
 │── README.md
 🔮 Future Improvements
 
-🔐 User authentication (login/signup)
-
 ☁️ Store wishlist data in a database
 
 🎨 Add categories & images for wishlist items
-
-📊 Analytics for wishlist usage
 
 🤝 Contributing
 
